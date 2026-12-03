@@ -1,0 +1,13 @@
+House_ID,Location,Area_sqft,Bedrooms,Age_years,Price_lakhs
+H01,Kathmandu,1200,2,5,65
+H02,Pokhara,1500,3,8,72
+H03,Bharatpur,1000,2,12,42
+H04,Kathmandu,2200,4,3,120
+H05,Pokhara,1800,3,6,85
+H06,Bharatpur,1300,3,10,55
+H07,Kathmandu,2500,5,2,145
+H08,Pokhara,1100,2,15,48
+H09,Bharatpur,1600,3,7,68
+H10,Kathmandu,1700,3,9,90
+H11,Pokhara,2000,4,4,105
+H12,Bharatpur,900,1,20,35

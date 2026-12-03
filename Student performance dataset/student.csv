@@ -1,0 +1,11 @@
+Student_ID,Gender,Age,Study_Hours,Attendance,Previous_Score,Final_Score
+S01,Male,19,2,65,55,58
+S02,Female,20,5,85,72,78
+S03,Male,18,3,75,60,65
+S04,Female,21,7,95,88,92
+S05,Male,19,1,50,45,48
+S06,Female,20,6,90,80,85
+S07,Male,22,4,80,68,72
+S08,Female,18,8,98,90,95
+S09,Male,21,2,60,50,54
+S10,Female,19,5,88,75,81
